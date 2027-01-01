@@ -1,0 +1,10 @@
+{
+  "name": "Élan – coach de musculation",
+  "short_name": "Élan",
+  "lang": "fr",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0c0d0b",
+  "theme_color": "#0c0d0b",
+  "icons": [{ "src": "icone.png", "sizes": "1024x1024", "type": "image/png" }]
+}
